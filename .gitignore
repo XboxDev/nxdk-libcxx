@@ -59,3 +59,8 @@ keep.lst
 
 # Editor by-products
 .vscode/
+
+# Make
+*.d
+*.o
+*.obj
